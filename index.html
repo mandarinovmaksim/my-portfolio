@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Личное портфолио Максима — начинающего программиста и студента ГУАП.">
+    <title>Максим | Портфолио программиста</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">MAX<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Главная секция -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="subtitle">ПРИВЕТ, МЕНЯ ЗОВУТ МАКСИМ</p>
+
+                <h1>Начинающий <span>программист</span></h1>
+
+                <p class="hero-description">
+                    Изучаю программирование, создаю собственные проекты
+                    и постоянно развиваю свои навыки в сфере IT.
+                </p>
+
+                <a href="#projects" class="main-button">
+                    Мои проекты
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/logo.svg" alt="Логотип Максима" class="avatar-placeholder">
+            </div>
+        </section>
+
+        <!-- Обо мне -->
+        <section id="about" class="section">
+<div class="about-photo">
+    <img src="images/my-photo.jpg" alt="Максим за компьютером">
+</div>
+            <h2>Обо мне</h2>
+
+            <div class="about-content">
+                <p>
+                    Меня зовут Максим. Я студент Санкт-Петербургского
+                    государственного университета аэрокосмического
+                    приборостроения (ГУАП), обучаюсь по направлению
+                    «Программная инженерия».
+                </p>
+
+                <p>
+                    Сейчас я изучаю основы программирования на C++,
+                    знакомлюсь с веб-разработкой и учусь создавать
+                    собственные цифровые продукты. Мне интересно
+                    разбираться в том, как устроены программы и сайты,
+                    находить решения технических задач и применять
+                    полученные знания на практике.
+                </p>
+
+                <p>
+                    В дальнейшем планирую развиваться в направлении
+                    backend-разработки, изучать новые технологии и
+                    работать над более сложными проектами.
+                    Для меня программирование — это возможность
+                    постоянно учиться, экспериментировать и воплощать
+                    собственные идеи в жизнь.
+                </p>
+            </div>
+
+            <div class="skills">
+                <h3>Мои навыки</h3>
+
+                <div class="skill-list">
+                    <span>C++</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Проекты -->
+        <section id="projects" class="section">
+            <h2>Мои проекты</h2>
+
+            <p class="section-description">
+                Здесь представлены мои учебные работы и проекты,
+                над которыми я работаю в процессе обучения.
+            </p>
+
+            <div class="project-gallery">
+
+                <div class="project-card">
+                    <img src="images/project1.jpg" alt="Проект на C++">
+                    <h3>Программы на C++</h3>
+                    <p>Учебные программы с использованием условий,
+                    циклов и функций.</p>
+                </div>
+
+                <div class="project-card">
+                    <img src="images/project2.jpg" alt="Работа с алгоритмами">
+                    <h3>Алгоритмы</h3>
+                    <p>Решение задач и изучение основных
+                    алгоритмов программирования.</p>
+                </div>
+
+                <div class="project-card">
+                    <img src="images/project3.jpg" alt="Веб-разработка">
+                    <h3>Веб-разработка</h3>
+                    <p>Создание сайтов с использованием
+                    HTML, CSS и JavaScript.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Контакты -->
+        <section id="contacts" class="section">
+            <h2>Связаться со мной</h2>
+
+            <p class="section-description">
+                Если у вас есть вопросы или предложения,
+                вы можете написать мне через форму обратной связи.
+            </p>
+
+            <form id="contact-form">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Ваше имя"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Ваш Email"
+                    required
+                >
+
+                <textarea
+                    id="message"
+                    placeholder="Ваше сообщение"
+                    required
+                ></textarea>
+
+                <button type="submit" class="main-button">
+                    Отправить сообщение
+                </button>
+
+                <p id="form-message"></p>
+
+            </form>
+
+            <div class="contact-links">
+                <p>Email: <a href="mailto:mandarinovmaksim@gmail.com">mandarinovmaksim@gmail.com</a></p>
+                <p>Телефон: <a href="tel:+79915548959">+7 (991) 554-89-59</a></p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer>
+        <div class="social-links">
+          
+            <a href="https://t.me/itsAzzarus" target="_blank">Telegram</a>
+        </div>
+
+        <p>© 2026 Максим. Все права защищены.</p>
+    </footer>
+
+</body>
+</html>

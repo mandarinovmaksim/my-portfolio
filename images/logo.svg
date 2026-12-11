@@ -1,0 +1,50 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+    <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#292044"/>
+            <stop offset="100%" stop-color="#100d1c"/>
+        </linearGradient>
+
+        <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#d8a4ff"/>
+            <stop offset="50%" stop-color="#a855f7"/>
+            <stop offset="100%" stop-color="#6d28d9"/>
+        </linearGradient>
+
+        <filter id="glow">
+            <feGaussianBlur stdDeviation="8" result="blur"/>
+            <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+        </filter>
+    </defs>
+
+    <circle cx="200" cy="200" r="190" fill="url(#bg)"/>
+
+    <circle cx="200" cy="200" r="174"
+            fill="none" stroke="#a855f7"
+            stroke-width="2" opacity="0.35"/>
+
+    <circle cx="200" cy="200" r="150"
+            fill="none" stroke="#c084fc"
+            stroke-width="1" stroke-dasharray="5 12"
+            opacity="0.5"/>
+
+    <path d="M75 100 L75 300 M325 100 L325 300"
+          stroke="#9333ea" stroke-width="3" opacity="0.5"/>
+
+    <path d="M115 265 V135 L200 225 L285 135 V265"
+          fill="none"
+          stroke="url(#neon)"
+          stroke-width="25"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          filter="url(#glow)"/>
+
+    <circle cx="200" cy="200" r="7" fill="#ffffff"/>
+
+    <circle cx="200" cy="26" r="5" fill="#c084fc"/>
+    <circle cx="200" cy="374" r="5" fill="#c084fc"/>
+</svg>
